@@ -1,0 +1,22 @@
+.app {
+  min-height: 100vh;
+  background: var(--color-bg);
+
+  &__body {
+    display: flex;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+
+    @media (max-width: 767px) {
+      flex-direction: column;
+      padding: 16px;
+    }
+  }
+
+  &__main {
+    flex: 1;
+    min-width: 0;
+  }
+}
