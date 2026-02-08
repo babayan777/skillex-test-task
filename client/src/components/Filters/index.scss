@@ -6,7 +6,7 @@
   color: #fff;
   border: none;
   border-radius: 8px;
-  font-size: 0.95rem;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   position: relative;
@@ -54,7 +54,7 @@
   }
 
   &__title {
-    font-size: 1.2rem;
+    font-size: 19px;
     font-weight: 700;
     margin: 0;
     color: var(--color-text);
@@ -64,7 +64,7 @@
     background: none;
     border: none;
     color: var(--color-primary);
-    font-size: 0.85rem;
+    font-size: 13px;
     cursor: pointer;
     font-weight: 500;
     padding: 0;
@@ -83,7 +83,7 @@
   }
 
   &__label {
-    font-size: 0.85rem;
+    font-size: 13px;
     font-weight: 600;
     color: var(--color-text-secondary);
     text-transform: uppercase;
@@ -101,7 +101,7 @@
     border-radius: 20px;
     border: 1px solid var(--color-border);
     background: #fff;
-    font-size: 0.85rem;
+    font-size: 13px;
     cursor: pointer;
     transition: all 0.15s;
     color: var(--color-text);
@@ -134,7 +134,7 @@
       padding: 8px 10px;
       border: 1px solid var(--color-border);
       border-radius: 6px;
-      font-size: 0.85rem;
+      font-size: 12px;
       outline: none;
       transition: border-color 0.15s;
     }
